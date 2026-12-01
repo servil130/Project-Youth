@@ -277,12 +277,12 @@ label cashier_minigame:
     $ _rollback = True
 
     $ pct = cashier_g.percent()
-    if pct >= 0.85:
-        $ rating = "Superb!"
-    elif pct >= 0.6:
-        $ rating = "OK"
+    if pct >= 0.90:
+        $ rating = "Best employee!"
+    elif pct >= 0.75:
+        $ rating = "Almost almost"
     else:
-        $ rating = "Try Again"
+        $ rating = "Worst employee"
     $ tip = (cashier_g.score // 10) * 100
     $ player_money += tip
     $ tip_text = "{:,}".format(tip)

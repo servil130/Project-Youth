@@ -318,12 +318,12 @@ label barista_minigame:
     $ _rollback = True
 
     $ pct = barista_g.percent()
-    if pct >= 0.85:
-        $ rating = "Superb!"
-    elif pct >= 0.6:
-        $ rating = "OK"
+    if pct >= 0.90:
+        $ rating = "So amazing!"
+    elif pct >= 0.75:
+        $ rating = "Ah Almost Almost"
     else:
-        $ rating = "Try Again"
+        $ rating = "Man you suck"
     $ tip = (barista_g.score // 10) * 100
     $ player_money += tip
     $ tip_text = "{:,}".format(tip)
